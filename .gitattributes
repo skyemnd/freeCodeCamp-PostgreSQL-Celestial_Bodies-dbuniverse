@@ -1,0 +1,5 @@
+# Ignore the internal freeCodeCamp test scripts
+.freeCodeCamp/* linguist-vendored
+
+# Force GitHub to count universe.sql as SQL programming code
+universe.sql linguist-detectable=true
