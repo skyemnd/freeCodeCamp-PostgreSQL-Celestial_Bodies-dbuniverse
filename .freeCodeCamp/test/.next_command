@@ -172,3 +172,6 @@ git push -u origin master
 git remote set-url origin https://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@github.com/skyemnd/freeCodeCamp-PostgreSQL-Celestial_Bodies-dbuniverse.git
 git push -u origin master
 git add .
+git commit -m "init commit"
+git push
+git push -u origin master
